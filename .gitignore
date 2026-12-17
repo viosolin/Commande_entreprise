@@ -1,0 +1,12 @@
+Proj_fin/[Ll]ibrary/
+Proj_fin/[Tt]emp/
+Proj_fin/[Oo]bj/
+Proj_fin/[Ll]ogs/
+Proj_fin/[Bb]uild/
+Proj_fin/[Bb]uilds/
+Proj_fin/[Uu]ser[Ss]ettings/
+Proj_fin/.vs/
+*.csproj
+*.sln
+*.suo
+*.user

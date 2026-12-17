@@ -1,0 +1,813 @@
+fileFormatVersion: 2
+guid: 53a2c3f320648d348a49e7adf39029c6
+ModelImporter:
+  serializedVersion: 24600
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: "\nClip 'alwena_kungfu' has import animation warnings that might lower retargeting quality:\nNote: Activate translation DOF on avatar to improve retargeting quality.\n\t'Alwena_Spine1' has translation animation that will be discarded.\n\t'Alwena_Head' has translation animation that will be discarded.\n\t'Alwena_LeftHand' has translation animation that will be discarded.\n\t'Alwena_RightHand' has translation animation that will be discarded.\n\t'Alwena_LeftFoot' has translation animation that will be discarded.\n\t'Alwena_RightFoot' has translation animation that will be discarded.\n"
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: alwena_kungfu
+      takeName: alwena_kungfu
+      internalID: -2990746044544097179
+      firstFrame: 0
+      lastFrame: 887
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000u
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: Alwena_Hips
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftUpLeg
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightUpLeg
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftLeg
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightLeg
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftFoot
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightFoot
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_Spine
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_Spine1
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_Neck
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_Head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftShoulder
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightShoulder
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftArm
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightArm
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftForeArm
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightForeArm
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftHand
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightHand
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftToeBase
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightToeBase
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftHandThumb1
+      humanName: Left Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftHandThumb2
+      humanName: Left Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftHandThumb3
+      humanName: Left Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftHandIndex1
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftHandIndex2
+      humanName: Left Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftHandIndex3
+      humanName: Left Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftHandMiddle1
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftHandMiddle2
+      humanName: Left Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftHandMiddle3
+      humanName: Left Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftHandRing1
+      humanName: Left Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftHandRing2
+      humanName: Left Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftHandRing3
+      humanName: Left Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftHandPinky1
+      humanName: Left Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftHandPinky2
+      humanName: Left Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_LeftHandPinky3
+      humanName: Left Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightHandThumb1
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightHandThumb2
+      humanName: Right Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightHandThumb3
+      humanName: Right Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightHandIndex1
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightHandIndex2
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightHandIndex3
+      humanName: Right Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightHandMiddle1
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightHandMiddle2
+      humanName: Right Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightHandMiddle3
+      humanName: Right Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightHandRing1
+      humanName: Right Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightHandRing2
+      humanName: Right Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightHandRing3
+      humanName: Right Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightHandPinky1
+      humanName: Right Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightHandPinky2
+      humanName: Right Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Alwena_RightHandPinky3
+      humanName: Right Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: alwena_kungfu(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_Hips
+      parentName: alwena_kungfu(Clone)
+      position: {x: 0, y: 0.8500339, z: 0}
+      rotation: {x: 0.06261602, y: 0.06851944, z: -0.012128016, w: 0.995609}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_Spine
+      parentName: Alwena_Hips
+      position: {x: -0, y: 0.07464262, z: 0}
+      rotation: {x: -0.025582979, y: -0.14598279, z: 0.006832892, w: 0.9889327}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_Spine1
+      parentName: Alwena_Spine
+      position: {x: -0, y: 0.19062753, z: 0}
+      rotation: {x: -0.09239035, y: 0.001735077, z: 0.04880555, w: 0.99452454}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_Neck
+      parentName: Alwena_Spine1
+      position: {x: -0, y: 0.20883304, z: 0}
+      rotation: {x: 0.01913896, y: 0.17647171, z: -0.00070709875, w: 0.9841194}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_Head
+      parentName: Alwena_Neck
+      position: {x: -0, y: 0.14109275, z: 0.018205516}
+      rotation: {x: 0.3536545, y: -0.007869937, z: 0.04918215, w: 0.9340491}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftShoulder
+      parentName: Alwena_Spine1
+      position: {x: -0.036549017, y: 0.16668819, z: -0.00392998}
+      rotation: {x: 0.10256507, y: 0.015055773, z: -0.15183493, w: 0.9829547}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftArm
+      parentName: Alwena_LeftShoulder
+      position: {x: -0.12856613, y: 0, z: 0}
+      rotation: {x: 0.604485, y: 0.14093636, z: 0.061925657, w: 0.78160095}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftForeArm
+      parentName: Alwena_LeftArm
+      position: {x: -0.29610837, y: 0, z: 0}
+      rotation: {x: 0.087223224, y: 0.012537016, z: 0.004986673, w: 0.99609745}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftHand
+      parentName: Alwena_LeftForeArm
+      position: {x: -0.19034168, y: 0, z: 0}
+      rotation: {x: -0.09349691, y: -0.14835475, z: 0.19297957, w: 0.9654057}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftHandThumb1
+      parentName: Alwena_LeftHand
+      position: {x: -0.022784492, y: -0.025891468, z: 0.036248058}
+      rotation: {x: -0.095817, y: -0.14009526, z: -0.317811, w: 0.93283904}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftHandThumb2
+      parentName: Alwena_LeftHandThumb1
+      position: {x: -0.020936344, y: 0, z: 0.013654136}
+      rotation: {x: -0.0000001713633, y: 0.26101652, z: 0.0000016707921, w: 0.96533436}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftHandThumb3
+      parentName: Alwena_LeftHandThumb2
+      position: {x: -0.027308272, y: 0, z: 0}
+      rotation: {x: 0, y: -0.17154716, z: -0, w: 0.9851759}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftHandIndex1
+      parentName: Alwena_LeftHand
+      position: {x: -0.09320928, y: 0, z: 0.036248058}
+      rotation: {x: 0.107575916, y: 0.070312455, z: 0.04358478, w: 0.9907492}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftHandIndex2
+      parentName: Alwena_LeftHandIndex1
+      position: {x: -0.04551379, y: 0, z: 0}
+      rotation: {x: 0.0000023469327, y: 0.00000021606681, z: -0.0000019199213, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftHandIndex3
+      parentName: Alwena_LeftHandIndex2
+      position: {x: -0.022756895, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0.64278764, w: 0.76604444}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftHandMiddle1
+      parentName: Alwena_LeftHand
+      position: {x: -0.09320928, y: 0, z: 0.012013641}
+      rotation: {x: 0.056780774, y: 0.06750956, z: 0.051008545, w: 0.9947948}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftHandMiddle2
+      parentName: Alwena_LeftHandMiddle1
+      position: {x: -0.050065167, y: 0, z: 0}
+      rotation: {x: -0.0000012516967, y: -0.000000052154032, z: -0.0000005066392, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftHandMiddle3
+      parentName: Alwena_LeftHandMiddle2
+      position: {x: -0.027308272, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0.59105116, w: 0.80663407}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftHandRing1
+      parentName: Alwena_LeftHand
+      position: {x: -0.088030994, y: 0, z: -0.012013641}
+      rotation: {x: 0.011483239, y: 0.06317006, z: 0.057804234, w: 0.99626124}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftHandRing2
+      parentName: Alwena_LeftHandRing1
+      position: {x: -0.04551379, y: 0, z: 0}
+      rotation: {x: 0.0000010812649, y: 0.0000013783567, z: -0.00000007357445, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftHandRing3
+      parentName: Alwena_LeftHandRing2
+      position: {x: -0.022756895, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0.53675884, w: 0.8437357}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftHandPinky1
+      parentName: Alwena_LeftHand
+      position: {x: -0.0828527, y: 0, z: -0.036248058}
+      rotation: {x: -0.030849237, y: 0.0566281, z: 0.06383432, w: 0.9958749}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftHandPinky2
+      parentName: Alwena_LeftHandPinky1
+      position: {x: -0.036411032, y: 0, z: 0}
+      rotation: {x: -0.00000048615016, y: 0.00000027939663, z: 0.000001760781, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftHandPinky3
+      parentName: Alwena_LeftHandPinky2
+      position: {x: -0.018205516, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0.47839636, w: 0.878144}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightShoulder
+      parentName: Alwena_Spine1
+      position: {x: 0.036255796, y: 0.16668819, z: -0.00392998}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightArm
+      parentName: Alwena_RightShoulder
+      position: {x: 0.12856613, y: 0, z: 0}
+      rotation: {x: -0, y: 0.04004527, z: -0.012517379, w: 0.9991195}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightForeArm
+      parentName: Alwena_RightArm
+      position: {x: 0.29610837, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightHand
+      parentName: Alwena_RightForeArm
+      position: {x: 0.19034168, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightHandThumb1
+      parentName: Alwena_RightHand
+      position: {x: 0.022784492, y: -0.025891468, z: 0.036248058}
+      rotation: {x: 0.012794925, y: -0.08936058, z: -0.019618738, w: 0.9957239}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightHandThumb2
+      parentName: Alwena_RightHandThumb1
+      position: {x: 0.020936344, y: 0, z: 0.013654136}
+      rotation: {x: 0.00000006332992, y: -0.2571332, z: -0.0000012186352, w: 0.966376}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightHandThumb3
+      parentName: Alwena_RightHandThumb2
+      position: {x: 0.027308272, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightHandIndex1
+      parentName: Alwena_RightHand
+      position: {x: 0.09320928, y: 0, z: 0.036248058}
+      rotation: {x: 0.2831822, y: -0.07485468, z: -0.027964585, w: 0.9557315}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightHandIndex2
+      parentName: Alwena_RightHandIndex1
+      position: {x: 0.04551379, y: 0, z: 0}
+      rotation: {x: -0.00000017881388, y: 0.0000011548395, z: 0.00000032782543, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightHandIndex3
+      parentName: Alwena_RightHandIndex2
+      position: {x: 0.022756895, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0.64278764, w: 0.76604444}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightHandMiddle1
+      parentName: Alwena_RightHand
+      position: {x: 0.09320928, y: 0, z: 0.012013641}
+      rotation: {x: 0.057458173, y: -0.0664913, z: -0.044317618, w: 0.99514496}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightHandMiddle2
+      parentName: Alwena_RightHandMiddle1
+      position: {x: 0.050065167, y: 0, z: 0}
+      rotation: {x: -0.00000021606677, y: 0.00000008195636, z: -0.00000039557912, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightHandMiddle3
+      parentName: Alwena_RightHandMiddle2
+      position: {x: 0.027308272, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0.64278764, w: 0.76604444}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightHandRing1
+      parentName: Alwena_RightHand
+      position: {x: 0.088030994, y: 0, z: -0.012013641}
+      rotation: {x: -0.17130288, y: -0.0546141, z: -0.058329154, w: 0.9819727}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightHandRing2
+      parentName: Alwena_RightHandRing1
+      position: {x: 0.04551379, y: 0, z: 0}
+      rotation: {x: -0.00000004470347, y: -0.0000012703235, z: -0.0000011641528, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightHandRing3
+      parentName: Alwena_RightHandRing2
+      position: {x: 0.022756895, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0.64278764, w: 0.76604444}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightHandPinky1
+      parentName: Alwena_RightHand
+      position: {x: 0.0828527, y: 0, z: -0.036248058}
+      rotation: {x: -0.39740247, y: -0.03936728, z: -0.069536194, w: 0.91415876}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightHandPinky2
+      parentName: Alwena_RightHandPinky1
+      position: {x: 0.036411032, y: 0, z: 0}
+      rotation: {x: 0.00000092387165, y: -0.0000010728833, z: -0.0000021830194, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightHandPinky3
+      parentName: Alwena_RightHandPinky2
+      position: {x: 0.018205516, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0.64278764, w: 0.76604444}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftUpLeg
+      parentName: Alwena_Hips
+      position: {x: -0.09102758, y: 0, z: 0}
+      rotation: {x: -0.10014792, y: 0.0031879814, z: -0.04189754, w: 0.99408495}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftLeg
+      parentName: Alwena_LeftUpLeg
+      position: {x: -0, y: -0.33777755, z: 0}
+      rotation: {x: 0.23095849, y: -0.019732812, z: -0.01986158, w: 0.9725607}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftFoot
+      parentName: Alwena_LeftLeg
+      position: {x: 0.000264287, y: -0.42817593, z: 0.00022292137}
+      rotation: {x: -0.026250882, y: -0.039753027, z: -0.04392409, w: 0.99789846}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_LeftToeBase
+      parentName: Alwena_LeftFoot
+      position: {x: -0, y: -0.05916792, z: 0.13654138}
+      rotation: {x: -0.0438215, y: -0.007815914, z: 0.0008671781, w: 0.9990085}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightUpLeg
+      parentName: Alwena_Hips
+      position: {x: 0.09102758, y: 0, z: 0}
+      rotation: {x: -0.17793086, y: -0.029220935, z: -0.016353691, w: 0.9834731}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightLeg
+      parentName: Alwena_RightUpLeg
+      position: {x: -0, y: -0.33777755, z: 0}
+      rotation: {x: 0.21141171, y: -0.08843376, z: 0.00671995, w: 0.973365}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightFoot
+      parentName: Alwena_RightLeg
+      position: {x: -0, y: -0.42210078, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Alwena_RightToeBase
+      parentName: Alwena_RightFoot
+      position: {x: -0, y: -0.05916792, z: 0.13654138}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
